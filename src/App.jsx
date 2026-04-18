@@ -83,7 +83,7 @@ const Navbar = () => {
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center pt-32 pb-20 overflow-hidden bg-primary">
+    <section className="relative min-h-screen flex items-center pt-24 pb-20 overflow-hidden bg-primary">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -124,7 +124,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="hidden md:block mt-20"
+          className="hidden md:block"
         >
           <div className="glass-panel p-8 rounded-3xl relative">
             <div className="absolute -top-6 -right-6 bg-accent p-4 rounded-2xl shadow-xl transform rotate-12 z-20">
